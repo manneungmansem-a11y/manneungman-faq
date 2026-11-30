@@ -1,0 +1,50 @@
+/* Shared by both landing URLs and the partner guide. */
+.fee-terms {
+  display: inline-flex;
+  max-width: 100%;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  vertical-align: baseline;
+}
+.fee-terms > .fee-title,
+.fee-terms > .eb-benefit {
+  white-space: nowrap;
+  font-weight: 700;
+  letter-spacing: -.035em;
+}
+.fee-terms > .fee-note {
+  display: inline-block;
+  padding-inline-start: 8px;
+  border-inline-start: 1px solid var(--fee-divider, #dadfe5);
+  color: var(--fee-note-color, #a13f48);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -.02em;
+  white-space: nowrap;
+  text-shadow: none;
+}
+.event-banner {
+  --fee-note-color: #ffb2b0;
+  --fee-divider: rgba(230, 238, 250, .32);
+}
+.event-banner .eb-benefit {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 750;
+  text-shadow: none;
+}
+.tab-v2-cta-box:has(.fee-terms) {
+  background: linear-gradient(120deg, #104e86, #123e73);
+  --fee-note-color: #ffc1bd;
+  --fee-divider: rgba(255, 255, 255, .32);
+}
+@media (max-width: 640px) {
+  .event-banner .event-banner-msg { gap: 4px 8px; }
+  .event-banner .eb-benefit { font-size: 14px; }
+  .event-banner .eb-tag { padding-inline: 7px; font-size: 11px; }
+  .event-banner .fee-terms { column-gap: 6px; }
+  .event-banner .fee-note { padding-inline-start: 6px; }
+}

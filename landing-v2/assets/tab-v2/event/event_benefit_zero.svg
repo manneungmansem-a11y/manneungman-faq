@@ -7,5 +7,5 @@
   <g filter="url(#shadow)"><rect x="84.00000000000001" y="90" width="132" height="108" rx="18" fill="#fff" stroke="#f4b840" stroke-width="10"/><path d="M108 129h84.00000000000001M108 159h66" stroke="#f4b840" stroke-width="10" stroke-linecap="round"/></g>
   <circle cx="234" cy="72" r="13.5" fill="#f7c65b" opacity=".9"/>
   <circle cx="66" cy="228" r="10.500000000000002" fill="#76c2ff" opacity=".8"/>
-  <text x="150" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="25" fill="#082449">8월 한 달간 플랫폼 수수료 0%</text>
+  <g font-family="Malgun Gothic, sans-serif"><text x="141" y="265" text-anchor="end" font-weight="700" font-size="17" fill="#17395a">플랫폼 수수료 무료</text><path d="M150 253v12" stroke="#cbd4de"/><text x="158" y="264" font-size="13" fill="#a13f48">별도 공지 전까지</text></g>
 </svg>
